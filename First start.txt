@@ -1,0 +1,49 @@
+Tep CPU — FIRST START
+
+1. Ujistěte se, že máte:
+
+- Python 3
+- tkinter
+- pip
+
+2. Volitelně nainstalujte psutil:
+
+pip install -r requirements.txt
+
+3. Rozbalte složku Tep_CPU kamkoliv.
+
+4. Upravte cesty v Tep_CPU.desktop:
+
+- Exec
+- Path
+- Icon
+
+5. Přetáhněte Tep_CPU.desktop na plochu.
+
+Důležité:
+Launcher doporučuji ponechat na ploše i při používání autostartu.
+
+Launcher slouží pro:
+
+- restart aplikace,
+- reset pozice overlaye,
+- a snadnější přetažení srdce po restartu.
+
+6. Pokud Linux zobrazí launcher jako text:
+
+- označte soubor jako důvěryhodný,
+- nebo povolte spouštění jako programu.
+
+7. Spusťte Tep_CPU.desktop.
+
+Doporučené umístění:
+
+- spodní lišta,
+- nebo volný roh obrazovky.
+
+Po restartu overlay lépe reaguje na zachycení myší a přetažení.
+
+Pokud se overlay dostane mimo obraz:
+
+- spusťte launcher z plochy znovu,
+- pozice se automaticky resetuje.

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Tep CPU
+Comment=Ambientni overlay indikator CPU aktivity
+Exec=python3 /DOPLN_CESTU/Tep_pc.py
+Path= /DOPLN_CESTU/Tep_CPU_Kodik
+Icon=/DOPLN_CESTU/Tep_CPU_Kodik/icon.png
+Terminal=false
+Categories=System;Monitor;
+StartupNotify=false

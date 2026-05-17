@@ -1,0 +1,27 @@
+Tep CPU — závislosti projektu
+
+Povinné:
+
+- Python 3
+
+- tkinter
+
+- pip
+
+Linux systémové balíčky mohou být například:
+
+python3
+
+python3-tk
+
+python3-pip
+
+Volitelné:
+
+Rozšířená detekce CPU aktivity
+
+psutil
+
+Pokud psutil není dostupný,
+
+aplikace automaticky použije Linux /proc/stat.
